@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two overlapping cards: an Ace of spades in front of a face-down card. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- back card, tilted -->
+    <group android:rotation="-12" android:pivotX="54" android:pivotY="54">
+        <path
+            android:fillColor="#B3261E"
+            android:pathData="M38,30h26a4,4 0 0 1 4,4v40a4,4 0 0 1 -4,4h-26a4,4 0 0 1 -4,-4v-40a4,4 0 0 1 4,-4z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#F3E9D2"
+            android:strokeWidth="1.6"
+            android:pathData="M40,33h22a2,2 0 0 1 2,2v38a2,2 0 0 1 -2,2h-22a2,2 0 0 1 -2,-2v-38a2,2 0 0 1 2,-2z" />
+    </group>
+    <!-- front card -->
+    <group android:rotation="8" android:pivotX="54" android:pivotY="54">
+        <path
+            android:fillColor="#F7F3EA"
+            android:pathData="M44,30h26a4,4 0 0 1 4,4v40a4,4 0 0 1 -4,4h-26a4,4 0 0 1 -4,-4v-40a4,4 0 0 1 4,-4z" />
+        <!-- spade -->
+        <path
+            android:fillColor="#1C1B1F"
+            android:pathData="M57,42c-3,5 -10,8 -10,14a5,5 0 0 0 8.5,3.5c-0.3,2.6 -1.2,4.6 -3,6.5h9c-1.8,-1.9 -2.7,-3.9 -3,-6.5a5,5 0 0 0 8.5,-3.5c0,-6 -7,-9 -10,-14z" />
+    </group>
+</vector>
